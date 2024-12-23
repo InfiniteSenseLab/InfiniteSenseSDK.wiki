@@ -2,7 +2,7 @@
 # 多传感器时间同步系统
 
 <p align="center" width="100%">
-   <img alt="title" src="./assets/img1.png"/>
+   <img alt="title" src="![](./assets/img1.png)"/>
 </p>
 
 ## 通知 (News)
